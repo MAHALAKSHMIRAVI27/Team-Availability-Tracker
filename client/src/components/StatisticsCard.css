@@ -1,0 +1,37 @@
+.stats-container{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    margin:30px 0;
+    flex-wrap:wrap;
+}
+
+.stat-card{
+    width:180px;
+    padding:20px;
+    border-radius:10px;
+    color:white;
+    text-align:center;
+    box-shadow:0 4px 8px rgba(0,0,0,.2);
+}
+
+.total{
+    background:#2563eb;
+}
+
+.available{
+    background:#16a34a;
+}
+
+.busy{
+    background:#f59e0b;
+}
+
+.offline{
+    background:#dc2626;
+}
+
+.stat-card h2{
+    font-size:32px;
+    margin-bottom:10px;
+}

@@ -1,0 +1,30 @@
+.availability-toggle {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.availability-toggle button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.available {
+  background-color: #22c55e;
+}
+
+.busy {
+  background-color: #f59e0b;
+}
+
+.offline {
+  background-color: #ef4444;
+}
+
+.availability-toggle button:hover {
+  opacity: 0.9;
+}

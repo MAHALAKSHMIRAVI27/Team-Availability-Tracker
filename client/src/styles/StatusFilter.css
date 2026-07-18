@@ -1,0 +1,17 @@
+.status-filter {
+  margin: 20px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.status-filter label {
+  font-weight: bold;
+}
+
+.status-filter select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #2563eb;
+  font-size: 15px;
+}

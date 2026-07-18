@@ -1,0 +1,52 @@
+.settings-layout {
+  display: flex;
+}
+
+.settings-page {
+  flex: 1;
+  padding: 30px;
+}
+
+.settings-page h1 {
+  color: #2563eb;
+  margin-bottom: 30px;
+}
+
+.settings-card {
+  background: white;
+  width: 500px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
+
+.setting-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 25px 0;
+}
+
+.setting-item label {
+  font-size: 18px;
+}
+
+.setting-item select {
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.logout-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background: crimson;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: darkred;
+}

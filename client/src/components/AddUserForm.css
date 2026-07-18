@@ -1,0 +1,41 @@
+.add-user-card{
+    width:420px;
+    margin:30px auto;
+    padding:25px;
+    background:white;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,.15);
+}
+
+.add-user-card h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.add-user-card form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.add-user-card input,
+.add-user-card select{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+}
+
+.add-user-card button{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.add-user-card button:hover{
+    background:#1d4ed8;
+}

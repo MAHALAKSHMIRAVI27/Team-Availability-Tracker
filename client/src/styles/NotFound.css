@@ -1,0 +1,34 @@
+.notfound {
+  min-height: calc(100vh - 140px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f4f7fc;
+  text-align: center;
+}
+
+.notfound h1 {
+  font-size: 100px;
+  color: #2563eb;
+}
+
+.notfound h2 {
+  margin: 15px 0;
+  color: #444;
+}
+
+.notfound button {
+  padding: 12px 30px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.notfound button:hover {
+  background: #1d4ed8;
+}
